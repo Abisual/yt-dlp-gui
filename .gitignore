@@ -1,4 +1,9 @@
+__pycache__/
+*.pyc
+*.spec
 /.venv/
 /.idea/
+src/build/
 /src/config.json
+src/dist/
 /src/ffmpeg/
